@@ -1,0 +1,6 @@
+NCERT_RAG_DATA/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+generated/
